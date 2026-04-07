@@ -68,7 +68,7 @@ Raw Clinical Dataset  (703 HCC surgical cases, 127 variables)
 │  │ SVM (RBF kernel)                 │    │
 │  └──────────────────────────────────┘    │
 │  Evaluation: 10-fold stratified CV       │
-│  Metrics: Accuracy · AUC · F1 · CM      │
+│  Metrics: Accuracy · AUC · F1 · CM       │
 └──────────────────────────────────────────┘
 ```
 
